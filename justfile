@@ -1,16 +1,4 @@
-set dotenv-load
-
-alias c := check
-
-[private]
-default:
-    @just --list
+set default-list
 
 check:
-    uv run -- prek run --all-files
-
-audit:
-    uv run -- prek run audit
-
-ci:
-    uv run -- prek run --all-files --stage manual
+    prek run --all-files

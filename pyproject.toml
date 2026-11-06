@@ -35,7 +35,6 @@ convention = "google"
 
 [dependency-groups]
 dev = [
-    "prek>=0.5.3",
     "ruff>=0.16.8",
     "ty>=0.0.82",
 ]
